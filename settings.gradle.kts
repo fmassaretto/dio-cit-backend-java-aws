@@ -1,0 +1,1 @@
+rootProject.name = "dio-cit-backend-java-aws"
